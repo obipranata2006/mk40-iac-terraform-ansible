@@ -13,7 +13,7 @@ Mata Kuliah DevOps (MK40) – S1 Teknologi Informasi, Universitas Pendidikan Nas
 | Nama Lengkap & NIM Praktikan | I Made Obi Pranata / 42430003 |
 | Tautan Repositori GitHub IaC | https://github.com/obipranata2006/mk40-iac-terraform-ansible |
 | Provider yang Digunakan | Terraform Docker lokal (`kreuzwerker/docker`) – Opsi 3 pada modul |
-| Total Waktu Re-Provisioning (Destroy → Live) | ISI_WAKTU_DARI_SC05 |
+| Total Waktu Re-Provisioning (Destroy → Live) | 2 MENIT 40 DETIK |
 | Studi Kasus Aplikasi | `campus-helpdesk-api` (Go/Golang) – endpoint `GET /healthz` dan `GET /api/incidents` |
 
 ### 1.1 Arsitektur
