@@ -1,0 +1,6 @@
+---
+- name: Konfigurasi Server Target secara Deklaratif dan Idempoten
+  hosts: target_servers
+  become: true
+  roles:
+    - docker_server

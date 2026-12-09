@@ -1,0 +1,14 @@
+---
+- name: Reload systemd
+  ansible.builtin.systemd:
+    daemon_reload: true
+
+- name: Restart helpdesk-api
+  ansible.builtin.systemd:
+    name: helpdesk-api
+    state: restarted
+
+- name: Restart SSH Service
+  ansible.builtin.service:
+    name: ssh
+    state: restarted

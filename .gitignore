@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.ansible/
+*.retry
+*.pem
+id_ed25519*
+ansible/inventory.ini
+.DS_Store
